@@ -1,0 +1,9 @@
+{
+  "name": "frontend-performance",
+  "description": "Brings frontend performance into the plan while you're still designing a feature.",
+  "author": {
+    "name": "Tahier Hussain"
+  },
+  "license": "MIT",
+  "keywords": ["frontend", "performance", "planning", "react"]
+}

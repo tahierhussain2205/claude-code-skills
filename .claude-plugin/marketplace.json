@@ -1,0 +1,15 @@
+{
+  "name": "tahier-skills",
+  "description": "A small collection of Claude Code skills, packaged as installable plugins.",
+  "owner": {
+    "name": "Tahier Hussain"
+  },
+  "plugins": [
+    {
+      "name": "frontend-performance",
+      "source": "./plugins/frontend-performance",
+      "description": "Brings frontend performance into the plan while you're still designing a feature. Flags the performance implications of architectural choices, recommends sensible defaults grounded in the repo's conventions, and warns when an optimization would be overkill. Advisor only.",
+      "category": "development"
+    }
+  ]
+}
